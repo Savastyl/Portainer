@@ -1,6 +1,6 @@
 module github.com/portainer/portainer
 
-go 1.21
+go 1.24
 
 require (
 	github.com/Masterminds/semver v1.5.0
@@ -62,7 +62,7 @@ require github.com/gorilla/securecookie v1.1.1 // indirect
 
 require (
 	github.com/Azure/go-ansiterm v0.0.0-20230124172434-306776ec8161 // indirect
-	github.com/Azure/go-ntlmssp v0.0.0-20200615164410-66371956d46c // indirect
+	github.com/Azure/go-ntlmssp v0.1.1 // indirect
 	github.com/BurntSushi/toml v1.3.2 // indirect
 	github.com/alecthomas/template v0.0.0-20190718012654-fb15b899a751 // indirect
 	github.com/alecthomas/units v0.0.0-20211218093645-b94a6e3cc137 // indirect
